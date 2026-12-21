@@ -4,7 +4,7 @@ import {escapeHtml as e, icon} from './layout.mjs';
 // Contextual internal links between services, case studies and insights.
 // Each pairing follows what the existing case study or article actually describes.
 export const serviceRelated = {
-  flowback: {cases: ['kinetic-logistics', 'luxe-estates'], insights: ['automate-your-highest-impact-workflow', 'what-happens-after-your-ai-system-launches', 'automate-invoices-and-delivery-paperwork']},
+  flowback: {cases: ['kinetic-logistics', 'luxe-estates'], insights: ['ai-automation-agency-india', 'automate-your-highest-impact-workflow', 'what-happens-after-your-ai-system-launches', 'automate-invoices-and-delivery-paperwork']},
   carryline: {cases: ['noir-clinic', 'luxe-estates'], insights: ['whatsapp-chatbot-business-india', 'ai-voice-receptionist-hindi-english', 'from-first-enquiry-to-booked-call', 'what-happens-after-your-ai-system-launches', 'reply-to-every-lead-in-seconds']},
   intentpath: {cases: ['velvet-co', 'hearth-home'], insights: ['website-that-loads-fast-and-sells', 'from-first-enquiry-to-booked-call']},
   previewops: {cases: ['pulse-fit-os'], insights: ['what-happens-after-your-ai-system-launches']},
@@ -67,7 +67,7 @@ export function caseRelatedLinks(caseSlug, primaryService) {
   const slugs = [...new Set([primaryService, ...used].filter(Boolean))];
   // Articles built from this case study come first, then articles tied to its services.
   const citing = insights.filter(i => (i.cases || []).includes(caseSlug)).map(i => i.slug);
-  const reading = [...new Set([...citing, ...slugs.flatMap(s => serviceRelated[s]?.insights || [])])].slice(0, 3);
+  const reading = [...new Set([...citing, ...slugs.flatMap(s => serviceRelated[s]?.insights || [])])].slice(0, 4);
   const items = [
     ...slugs.map(serviceCopy).filter(Boolean).map(s => card(`/services/${s.slug}`, `Service · ${s.category}`, s.title, s.description)),
     ...reading.map(insightCopy).filter(Boolean).map(i => card(`/blog/${i.slug}`, `Insight · ${i.readTime}`, i.title, i.intro))

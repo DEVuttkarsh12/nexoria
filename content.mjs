@@ -1283,5 +1283,60 @@ export const insights = [
         "Note your current median reply time, the questions your team repeats on WhatsApp every day, and which CRM or sheet needs updating. Zykken's free 30-minute audit turns one workflow recording into three opportunities ranked by potential return, and every WhatsApp chatbot is custom-quoted."
       ]
     ]
+  },
+  {
+    "slug": "ai-automation-agency-india",
+    "cases": [
+      "kinetic-logistics",
+      "hearth-home",
+      "luxe-estates"
+    ],
+    "faqs": [
+      [
+        "What does an AI automation agency in India do?",
+        "It maps the repeated work that waits for a person and connects the tools a team already uses, so that work moves on its own and only exceptions reach staff. Zykken, an AI automation agency and business-systems studio in India, builds lead routing, onboarding, document processing and reporting around your existing tools. At Kinetic Logistics in Goa, document AI reads PODs and invoices and syncs them to sheet and CRM, which gave the ops team 31 hours back every week."
+      ],
+      [
+        "Which business tasks can an AI automation agency automate?",
+        "The workflows that burn the most hours: lead routing and instant follow-up, onboarding and reminders, reporting and reconciliation. For Kinetic Logistics, that meant reading PODs and invoices and syncing them to sheet and CRM. For Hearth & Home in Kochi, accurate quotes in under 60 seconds and 60-day auto follow-up. For Luxe Estates in Mumbai, instant CRM routing, duplicate detection and a 90-day nurture. Your workflows and integrations are scoped in discovery."
+      ],
+      [
+        "How long does it take to set up AI automation for a business in India?",
+        "It depends on the scope agreed in your proposal. Hearth & Home's first automation went live in 2 days, Kinetic Logistics went from audit to live in 14 days, and Luxe Estates' lead qualifier with CRM routing went live in 16 days. Every project is custom-quoted after a free 30-minute audit."
+      ]
+    ],
+    "seoTitle": "AI Automation Agency in India: What We Automate",
+    "description": "How an AI automation agency in India automates documents, quotes and lead routing, with results from Kinetic Logistics, Hearth & Home and Luxe Estates.",
+    "title": "What an AI automation agency in India actually automates.",
+    "category": "AI AUTOMATION",
+    "image": "/assets/insight-1.png",
+    "readTime": "3 min read",
+    "intro": "An AI automation agency in India is most useful when repeated work still waits for a person: documents retyped into sheets, quotes written by hand, and leads sitting in a shared inbox. Zykken builds that automation around the tools a team already uses, such as the inbox, sheets, CRM and invoices. Here is what that looked like in three published projects.",
+    "sections": [
+      [
+        "Find the work that waits for a person",
+        "Start with the task that costs the most time, errors or sales. At Kinetic Logistics in Goa, PODs, invoices and driver WhatsApp updates ate the ops manager's entire week, with billing disputes from missing proofs, sheet-to-CRM copy-paste and Friday invoicing marathons. At Hearth & Home in Kochi, site enquiries got slow manual quotes and follow-ups died after day 2. At Luxe Estates in Mumbai, high-intent Meta and portal leads sat in a shared inbox with a 6-hour median first response."
+      ],
+      [
+        "Let documents and invoices process themselves",
+        "In 14 days, Zykken added document AI at Kinetic Logistics that extracts POD and invoice fields, syncs them to sheet and CRM, and flags only exceptions in one inbox with everything attached, plus a driver WhatsApp update parser and Friday auto-reconciliation. The ops team got 31 hours back every week, billing disputes fell 50% in 60 days, and the build went from audit to live 4 days early."
+      ],
+      [
+        "Get the first automation live quickly, even if you are not technical",
+        "Hearth & Home's founder is non-technical and dreaded AI as complex and risky. Zykken recorded one sales call, mapped 3 automations and had the first live in 2 days: accurate quotes in under 60 seconds, 60-day auto follow-up and one Slack summary a day. The website and CRM went live in 12 days, and enquiries rose 2.6x with no new hires."
+      ],
+      [
+        "Route leads and follow up without a shared inbox",
+        "In 16 days, Zykken wired a WhatsApp and voice qualifier onto every Luxe Estates ad and portal, with instant CRM routing, duplicate detection, a viewing scheduler synced to each agent's calendar, and a 90-day nurture that revives cold enquiries automatically. Median speed-to-lead fell to 38 seconds, 24/7, and qualified viewings rose 312% in 90 days, while owners only see hot, booked viewings."
+      ],
+      [
+        "Keep people in control of exceptions",
+        "Automation should not hide mistakes. Zykken's Business Automation work adds a recovery desk that shows the completed steps, the failed handoff and the person responsible for getting it moving again, and uncertain actions go to your team for review. At Kinetic Logistics, only exceptions land in one inbox, with everything attached."
+      ],
+      [
+        "Start with one workflow and measure it",
+        "Pick the one repeated task that costs your team the most, note how long it takes today, and track that number after launch. Zykken's free 30-minute audit turns one workflow recording into three opportunities ranked by potential return, and every automation project is custom-quoted."
+      ]
+    ]
   }
 ];
