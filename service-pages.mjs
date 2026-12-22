@@ -78,7 +78,7 @@ const SEO = {
   flowback: ['AI Workflow & Business Automation in India', 'AI workflow automation for lead routing, onboarding, documents and reporting, built around your existing tools. Custom-quoted, with a free 30-minute audit.'],
   carryline: ['WhatsApp Chatbot & Hindi AI Voice Agents in India', 'WhatsApp chatbots and AI voice agents in Hindi and English for Indian businesses: answer enquiries, qualify leads, book calls and hand off to your team.'],
   intentpath: ['Website Design & Development Company in India', 'Website design and development in India: copy, design, build and measurement in one project, with a guided enquiry journey to the right person.'],
-  previewops: ['Custom Software Development, Portals & Dashboards', 'Custom portals, dashboards, member apps and internal tools with an approval preview: inspect affected records, review the change, then commit with a receipt.'],
+  previewops: ['Custom Software & Portals for Businesses in India', 'Custom portals, dashboards, member apps and internal tools with an approval preview: inspect affected records, review the change, then commit with a receipt.'],
   pledgedesk: ['CRM for Real Estate & Sales Teams in India', 'A custom CRM that tracks leads and the commitments inside conversations. For Luxe Estates, real estate lead follow-up went from 6 hours to 38 seconds.']
 };
 // Visible hero sentence that repeats each page's search phrase in plain words,
@@ -244,6 +244,26 @@ export function automationIndiaSection(slug) {
   return {html, faqs};
 }
 
+// Custom software & portals section for the Custom Software & Portals page.
+// Every figure restates the published Pulse Fit OS case study (content.mjs) and service copy.
+// No new clients, prices or results.
+export function softwareIndiaSection(slug) {
+  if (slug !== 'previewops') return null;
+  const p = caseStudies.find(x => x.slug === 'pulse-fit-os');
+  if (!p) return null;
+  const cards = [
+    ['One system instead of DMs and spreadsheets', `At ${p.client} in ${p.city}, bookings lived in DMs, payments in spreadsheets and diet plans in screenshots, and a previous dev had stalled for six months. In ${p.elapsed} we shipped a member app (book, pay, track), a trainer dashboard (rosters, payments, churn alerts) and an AI plan generator.`],
+    ['1,100 admin hours saved per year', `${p.client} went from idea to live across two locations in ${p.elapsed}. Results: ${p.results[0].value} admin saved per year, and ${p.results[1].value} member retention in 4 months, so trainers coach again instead of chasing sheets.`],
+    ['Preview changes before they hit live records', `For bulk edits and scheduling operations, Custom Software & Portals adds Change Rehearsal: an operator previews affected records, booking conflicts and required approvals before committing, and every approved update keeps a before-and-after receipt.`]
+  ];
+  const faqs = [
+    ['What kinds of custom software and portals does Zykken build?', `We build member apps, trainer and operations dashboards, customer or vendor portals, internal tools and fixed-scope MVPs for teams outgrowing spreadsheets. For ${p.client} in ${p.city}, that meant a member app, a trainer dashboard and an AI plan generator in one system. Every project is scoped around your workflow in discovery.`],
+    ['How long does it take to build custom software or an internal portal?', `Timelines depend on the portals, roles, permissions and integrations in scope, agreed in your proposal. For ${p.client} in ${p.city}, the member app, trainer dashboard and AI plan generator went from idea to live across two locations in ${p.elapsed}.`]
+  ];
+  const html = `<section class="section detail-section detail-software-india" id="custom-software-india" aria-labelledby="software-india-title"><div class="container"><div class="detail-section-heading reveal">${tag('Custom software in India')}<h2 id="software-india-title">Custom software and portals for businesses in India.</h2><p>We build custom software, member apps, portals and internal dashboards for businesses in India outgrowing spreadsheets and DMs, with permissions and approval previews before live records change.</p></div><div class="detail-deliverable-grid">${cards.map(([title, text], i) => `<article class="detail-deliverable surface reveal"><span class="detail-card-symbol" aria-hidden="true">${icon(['code', 'chart', 'shield'][i])}</span><h3>${e(title)}</h3><p>${e(text)}</p></article>`).join('')}</div><a class="detail-text-link detail-related-work" href="/case-study/${e(p.slug)}">Read the ${e(p.client)} software case study ${icon('arrow')}</a></div></section>`;
+  return {html, faqs};
+}
+
 function faq(items) {
   return `<div class="detail-faq-list">${items.map(([question, answer]) => `<details><summary><span>${e(question)}</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>${e(answer)}</p></div></details>`).join('')}</div>`;
 }
@@ -259,6 +279,7 @@ export function serviceDetailPage(slug) {
   const crm = realEstateCrmSection(slug);
   const wa = whatsappChatbotSection(slug);
   const auto = automationIndiaSection(slug);
+  const soft = softwareIndiaSection(slug);
   const faqs = [
     copy.faq,
     ...(hindi ? hindi.faqs : []),
@@ -266,6 +287,7 @@ export function serviceDetailPage(slug) {
     ...(auto ? auto.faqs : []),
     ...(web ? web.faqs : []),
     ...(crm ? crm.faqs : []),
+    ...(soft ? soft.faqs : []),
     serviceProjectsFaq(slug, item.title),
     serviceCostFaq(slug),
     ['Do we have to replace our current tools?', 'We begin with the tools you already use. Discovery checks their available integrations, permissions and data before we recommend the build. Any new software and third-party usage costs are made clear in the proposal.'],
@@ -278,7 +300,7 @@ export function serviceDetailPage(slug) {
     </div></section>
 
     <section class="section detail-section"><div class="container detail-fit-grid"><div class="detail-copy reveal">${tag('The right starting point')}<h2>When ${e(item.title)} makes sense.</h2><p>${e(copy.fit)}</p>${item.detailParagraphs.map(paragraph => `<p>${e(paragraph)}</p>`).join('')}</div><aside class="detail-fit-card surface reveal"><span class="detail-label">Start with these questions</span><h3>Map the work before choosing the build.</h3>${checkedList(copy.questions)}<a class="detail-text-link" href="/process">See how we scope a project ${icon('arrow')}</a></aside></div></section>
-${auto ? `\n    ${auto.html}\n` : ''}${wa ? `\n    ${wa.html}\n` : ''}${hindi ? `\n    ${hindi.html}\n` : ''}${web ? `\n    ${web.html}\n` : ''}${crm ? `\n    ${crm.html}\n` : ''}
+${auto ? `\n    ${auto.html}\n` : ''}${wa ? `\n    ${wa.html}\n` : ''}${hindi ? `\n    ${hindi.html}\n` : ''}${web ? `\n    ${web.html}\n` : ''}${crm ? `\n    ${crm.html}\n` : ''}${soft ? `\n    ${soft.html}\n` : ''}
     <section class="section detail-section detail-feature-section" id="signature-build"><div class="container"><div class="detail-section-heading reveal">${tag('The signature build')}<h2>${e(item.signature.name)}</h2><p>${e(item.signature.description)}</p></div><ol class="detail-step-grid">${item.signature.steps.map(([title, description], i) => `<li class="surface reveal"><span class="detail-step-index" aria-hidden="true">0${i + 1}</span><h3>${e(title)}</h3><p>${e(description)}</p></li>`).join('')}</ol><div class="detail-example surface reveal"><span class="detail-example-symbol" aria-hidden="true">${icon(item.icon)}</span><div><span class="detail-label">A practical example</span><p>${e(item.signature.example)}</p></div></div></div></section>
 
     <section class="section detail-section"><div class="container"><div class="detail-section-heading reveal">${tag('Your project scope')}<h2>The pieces of your build.</h2><p>We agree the useful first version, the connected tools and the operating rules before expanding the system.</p></div><div class="detail-deliverable-grid">${item.details.map((detail, i) => `<article class="detail-deliverable surface reveal"><span class="detail-card-symbol" aria-hidden="true">${icon(['code', 'workflow', 'shield'][i])}</span><h3>${e(['What we deliver', 'Where it fits', 'What we agree together'][i])}</h3>${checkedList(detail.items)}</article>`).join('')}</div><a class="detail-text-link detail-related-work" href="/case-study/${e(copy.case[0])}">${e(copy.case[1])} ${icon('arrow')}</a></div></section>

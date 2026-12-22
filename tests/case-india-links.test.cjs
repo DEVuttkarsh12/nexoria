@@ -8,7 +8,8 @@ const expected = {
   'noir-clinic': ['/services/carryline#whatsapp-chatbot-india', '/services/carryline#hindi-voice-agents'],
   'kinetic-logistics': ['/services/carryline#whatsapp-chatbot-india', '/services/flowback#ai-automation-india'],
   'hearth-home': ['/services/flowback#ai-automation-india', '/services/intentpath#website-development-india', '/services/pledgedesk#real-estate-crm-india'],
-  'velvet-co': ['/services/intentpath#website-development-india']
+  'velvet-co': ['/services/intentpath#website-development-india'],
+  'pulse-fit-os': ['/services/previewops#custom-software-india']
 };
 
 test('case studies deep-link to the India sections that cite them', async () => {
@@ -28,6 +29,4 @@ test('case studies deep-link to the India sections that cite them', async () => 
       assert.ok(section.includes(clientName.replace(/&/g, '&amp;')), `#${id} cites ${clientName}`);
     }
   }
-  const pulse = (await renderRoute('/case-study/pulse-fit-os', site)).html;
-  assert.ok(!pulse.includes('case-india-links'), 'no India links where no section cites the case');
 });

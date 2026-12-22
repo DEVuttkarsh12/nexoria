@@ -18,14 +18,15 @@ const serviceCopy = slug => services.find(s => s.slug === slug);
 const card = (href, label, title, text) => `<li><a class="related-link-card surface reveal" href="${e(href)}"><span class="detail-label">${e(label)}</span><strong>${e(title)}</strong><span class="related-link-text">${e(text)}</span><span class="related-link-arrow" aria-hidden="true">${icon('arrow')}</span></a></li>`;
 
 // India-focused sections on the service pages and the published case studies each one cites
-// (mirrors hindiVoiceSection, whatsappChatbotSection, automationIndiaSection, websiteIndiaSection
-// and realEstateCrmSection in service-pages.mjs). Used to deep-link case studies to those sections.
+// (mirrors hindiVoiceSection, whatsappChatbotSection, automationIndiaSection, websiteIndiaSection,
+// realEstateCrmSection and softwareIndiaSection in service-pages.mjs). Used to deep-link case studies to those sections.
 export const indiaSections = [
   {service: 'carryline', id: 'whatsapp-chatbot-india', title: 'WhatsApp chatbots for businesses in India', cases: ['luxe-estates', 'noir-clinic', 'kinetic-logistics']},
   {service: 'carryline', id: 'hindi-voice-agents', title: 'AI voice agents that speak Hindi and English', cases: ['noir-clinic']},
   {service: 'flowback', id: 'ai-automation-india', title: 'AI automation for businesses in India', cases: ['kinetic-logistics', 'hearth-home', 'luxe-estates']},
   {service: 'intentpath', id: 'website-development-india', title: 'Website development for businesses in India', cases: ['velvet-co', 'hearth-home']},
-  {service: 'pledgedesk', id: 'real-estate-crm-india', title: 'CRM for real estate businesses in India', cases: ['luxe-estates', 'hearth-home']}
+  {service: 'pledgedesk', id: 'real-estate-crm-india', title: 'CRM for real estate businesses in India', cases: ['luxe-estates', 'hearth-home']},
+  {service: 'previewops', id: 'custom-software-india', title: 'Custom software and portals for businesses in India', cases: ['pulse-fit-os']}
 ];
 
 export function caseIndiaLinks(caseSlug) {
