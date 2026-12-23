@@ -3,7 +3,7 @@ import {renderLegalPage} from './legal-pages.mjs';
 import {original, caseStudies, services, testimonials, values, timeline, faqs, insights} from './content.mjs';
 import {escapeHtml as e, icon, tag, button, sectionHeading, pageHero, ctaSection, faqSection, contactForm} from './layout.mjs';
 import {caseCard, insightCards} from './home.mjs';
-import {insightRelatedServices, insightRelatedCases, caseRelatedLinks, caseIndiaLinks} from './related-links.mjs';
+import {insightRelatedServices, insightRelatedCases, caseRelatedLinks, caseIndiaLinks, serviceHubLinks} from './related-links.mjs';
 import {projectVisual} from './project-visuals.mjs';
 import {clientEmblem} from './people-visuals.mjs';
 import {homeProcess} from './delivery-visuals.mjs';
@@ -31,7 +31,7 @@ const signatureFeature = item => `<article class="signature-feature surface reve
 const servicePreview = item => `<div class="service-graphic ed-service-graphic reveal">${serviceSpecimen(item)}</div>`;
 
 export function servicesPage() {
- const serviceBody = services.map((item,i) => `<section class="section service-detail ${i%2?'section-muted':''}" id="${e(item.id)}"><div class="container"><div class="service-detail-top ${i%2?'split-reverse':''}"><div class="service-copy reveal">${tag(`${item.number} / ${item.category}`)}<h2>${e(item.title)}</h2><p class="service-tagline">${e(item.tagline)}</p><p>${e(item.description)}</p>${button(`Explore ${item.title}`,`/services/${item.slug}`)}</div>${servicePreview(item)}</div><div class="catalog-signature surface"><span class="eyebrow">SIGNATURE FEATURE</span><h3>${e(item.signature.name)}</h3><p>${e(item.signature.description)}</p></div></div></section>`).join('');
+ const serviceBody = services.map((item,i) => `<section class="section service-detail ${i%2?'section-muted':''}" id="${e(item.id)}"><div class="container"><div class="service-detail-top ${i%2?'split-reverse':''}"><div class="service-copy reveal">${tag(`${item.number} / ${item.category}`)}<h2>${e(item.title)}</h2><p class="service-tagline">${e(item.tagline)}</p><p>${e(item.description)}</p>${button(`Explore ${item.title}`,`/services/${item.slug}`)}</div>${servicePreview(item)}</div><div class="catalog-signature surface"><span class="eyebrow">SIGNATURE FEATURE</span><h3>${e(item.signature.name)}</h3><p>${e(item.signature.description)}</p></div>${serviceHubLinks(item.slug)}</div></section>`).join('');
  return `${pageHero('Our expertise','Five systems.<br>A signature edge.','Recover a stalled workflow. Carry a conversation forward. Clarify an enquiry. Preview a change. Keep a promise. Custom-built around your business.')}
  <section class="section section-tight"><div class="container"><div class="service-jump-links">${services.map(item => `<a href="#${e(item.id)}">${icon(item.icon)}<span><strong>${e(item.title)}</strong><small>${e(item.category)}</small></span>${icon('arrow')}</a>`).join('')}</div><p class="service-scope-note">Choose a starting point. We shape the feature, integrations and delivery plan together. Every system receives a custom quote.</p></div></section>
  ${serviceBody}

@@ -75,3 +75,18 @@ export function caseRelatedLinks(caseSlug, primaryService) {
   ];
   return items.length ? `<ul class="related-link-grid">${items.join('')}</ul>` : '';
 }
+
+// Services hub (/services): deep-links each service block to its India section(s), primary case study and key insight guide(s).
+export function serviceHubLinks(serviceSlug) {
+  const rel = serviceRelated[serviceSlug];
+  const india = indiaSections.filter(sec => sec.service === serviceSlug);
+  const primaryCase = caseCopy(rel?.cases?.[0]);
+  const guides = (rel?.insights || []).slice(0, Math.max(1, india.length)).map(insightCopy).filter(Boolean);
+  const items = [
+    ...india.map(sec => `<li><a class="detail-text-link" href="/services/${e(sec.service)}#${e(sec.id)}">${e(sec.title)} ${icon('arrow')}</a></li>`),
+    ...(primaryCase ? [`<li><a class="detail-text-link" href="/case-study/${e(primaryCase.slug)}">${e(primaryCase.client)} (${e(primaryCase.city)}) ${icon('arrow')}</a><span> — ${e(primaryCase.title)}</span></li>`] : []),
+    ...guides.map(g => `<li><a class="detail-text-link" href="/blog/${e(g.slug)}">${e(g.title)} ${icon('arrow')}</a><span> — ${e(g.readTime)}</span></li>`)
+  ];
+  if (!items.length) return '';
+  return `<div class="service-hub-links"><h4>India guides &amp; proof</h4><ul>${items.join('')}</ul></div>`;
+}
