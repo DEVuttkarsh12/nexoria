@@ -31,7 +31,7 @@
 
 ## Key pages
 - [Services](https://www.zykken.com/services)
-- [Work / case studies](https://www.zykken.com/work)
+- [Work / case studies](https://www.zykken.com/work): six published projects, with an "India guides & proof" section linking each India service topic (WhatsApp chatbots, Hindi voice agents, AI automation, website development, real estate CRM, custom software) to the case studies it cites and the matching guide.
 - [FAQs](https://www.zykken.com/faq)
 - [Custom quote](https://www.zykken.com/custom-quote): no fixed packages; all work is custom-quoted.
 - [Contact / free 30-minute audit](https://www.zykken.com/contact)

@@ -90,3 +90,21 @@ export function serviceHubLinks(serviceSlug) {
   if (!items.length) return '';
   return `<div class="service-hub-links"><h4>India guides &amp; proof</h4><ul>${items.join('')}</ul></div>`;
 }
+
+// Work hub (/work): for each India-focused service section, link the section, the published case studies it cites and the insight guide built from those projects.
+const indiaSectionGuides = {
+  'whatsapp-chatbot-india': 'whatsapp-chatbot-business-india',
+  'hindi-voice-agents': 'ai-voice-receptionist-hindi-english',
+  'ai-automation-india': 'ai-automation-agency-india',
+  'website-development-india': 'website-that-loads-fast-and-sells',
+  'real-estate-crm-india': 'real-estate-crm-india'
+};
+
+export function workHubGuides() {
+  const items = indiaSections.map(sec => {
+    const cases = sec.cases.map(caseCopy).filter(Boolean);
+    const guide = insightCopy(indiaSectionGuides[sec.id]);
+    return "<li class=\"work-india-item\"><a class=\"detail-text-link work-india-topic\" href=\"/services/" + e(sec.service) + "#" + e(sec.id) + "\">" + e(sec.title) + " " + icon('arrow') + "</a><ul><li><span>Case studies:</span> " + cases.map(c => "<a class=\"detail-text-link\" href=\"/case-study/" + e(c.slug) + "\">" + e(c.client) + " (" + e(c.city) + ")</a>").join(', ') + "</li>" + (guide ? "<li><span>Guide:</span> <a class=\"detail-text-link\" href=\"/blog/" + e(guide.slug) + "\">" + e(guide.title) + "</a></li>" : '') + "</ul></li>";
+  });
+  return "<ul class=\"work-india-guides\">" + items.join('') + "</ul>";
+}
