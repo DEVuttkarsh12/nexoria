@@ -108,3 +108,19 @@ export function workHubGuides() {
   });
   return "<ul class=\"work-india-guides\">" + items.join('') + "</ul>";
 }
+
+export function homeServiceIndiaLinks(serviceSlug) {
+  const secs = indiaSections.filter(sec => sec.service === serviceSlug);
+  if (!secs.length) return '';
+  return '<div class="home-service-india">' + secs.map(sec => '<a class="text-link home-service-india-link" href="/services/' + e(sec.service) + '#' + e(sec.id) + '">' + e(sec.title) + ' ' + icon('arrow') + '</a>').join('') + '</div>';
+}
+
+export function homeTargetGuides() {
+  return [
+    'ai-automation-agency-india',
+    'whatsapp-chatbot-business-india',
+    'ai-voice-receptionist-hindi-english',
+    'real-estate-crm-india',
+    'website-that-loads-fast-and-sells'
+  ].map(insightCopy).filter(Boolean);
+}
