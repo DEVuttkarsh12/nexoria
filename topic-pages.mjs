@@ -139,7 +139,8 @@ export function testimonialsPage(){
 }
 
 export const aboutZykkenFaqs = [
-    ['What is Zykken?','Zykken is an AI automation agency and business-systems studio in India. We build business automation, WhatsApp and voice AI agents, website design and development, custom software and CRM for growing businesses, and every project is custom-quoted.'],
+    ['What is Zykken?','Zykken is an AI automation agency and business-systems studio based in Chandigarh, India. We build business automation, WhatsApp and voice AI agents, website design and development, custom software and CRM for growing businesses, and every project is custom-quoted.'],
+    ['Where is Zykken based, and do you work with clients outside India?','Zykken is based in Chandigarh, India. We work with businesses in Chandigarh and the Tricity (Mohali and Panchkula), with clients across India, and with companies worldwide. Every project, wherever you are, starts with a free 30-minute audit and a custom quote.'],
     ['What services does Zykken offer?','Five services: Website Design & Development, WhatsApp & Voice AI Agents (in Hindi and English), CRM & Lead Follow-up, Business Automation, and Custom Software & Portals (portals, dashboards and internal tools with an approval preview).'],
     ['Do you build WhatsApp chatbots for businesses in India?','Yes. We build WhatsApp chatbots and AI agents for enquiries, qualification and booking, connected to the other channels you choose so an approved handoff keeps its context.'],
     ['Can your AI voice agents speak Hindi?','Yes. Our WhatsApp and AI voice agents work in Hindi and English, with a shared handoff brief so your team knows what was asked, what was agreed and who takes over.'],

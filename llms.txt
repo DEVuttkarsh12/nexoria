@@ -1,6 +1,12 @@
 # Zykken
 
-> Zykken is an AI automation agency and business-systems studio in India. We build business automation, WhatsApp chatbots and AI voice agents (Hindi and English), CRM with lead follow-up, website design and development, and custom software for growing businesses. All work is custom-quoted, and every project starts with a free 30-minute audit. Contact: info@zykken.com
+> Zykken is an AI automation agency and business-systems studio based in Chandigarh, India, working with clients in Chandigarh (Tricity), across India and worldwide. We build business automation, WhatsApp chatbots and AI voice agents (Hindi and English), CRM with lead follow-up, website design and development, and custom software for growing businesses. All work is custom-quoted, and every project starts with a free 30-minute audit. Contact: info@zykken.com
+
+## Where we work
+- Based in Chandigarh, India.
+- Local: businesses in Chandigarh and the Tricity (Mohali, Panchkula).
+- India: clients across India (case studies in Mumbai, Delhi, Pune, Goa, Kochi and Bengaluru).
+- International: companies worldwide. Every project starts with a free 30-minute audit.
 
 ## Services
 - [Website Design & Development](https://www.zykken.com/services/intentpath): Website design and development in India: copy, design, build and measurement in one project, with a guided enquiry journey to the right person.

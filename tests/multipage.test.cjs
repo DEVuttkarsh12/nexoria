@@ -138,7 +138,7 @@ test('service pages publish an enriched Service JSON-LD linked as the page main 
     assert.equal(page.mainEntity['@id'], service['@id']);
     for (const key of ['serviceType', 'description', 'alternateName', 'availableChannel', 'offers']) assert.ok(service[key], `${route} Service.${key}`);
     assert.deepEqual(service.availableChannel.availableLanguage.map(l => l.alternateName), ['en', 'hi']);
-    assert.equal(service.areaServed.name, 'India');
+    assert.ok(service.areaServed.some(a => a.name === 'India') && service.areaServed.some(a => a.name === 'Worldwide'));
   }
 });
 
@@ -267,7 +267,7 @@ test('about page answers who-is-Zykken questions visibly, as FAQPage and AboutPa
   const graph = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])).flatMap(b => b['@graph'] || [b]);
   assert.ok(graph.some(n => n['@type'] === 'AboutPage'), 'about page typed AboutPage');
   const faq = graph.find(n => n['@type'] === 'FAQPage');
-  assert.ok(faq && faq.mainEntity.length === 9, 'about FAQPage has 9 questions');
+  assert.ok(faq && faq.mainEntity.length === 10, 'about FAQPage has 10 questions');
   assert.ok(faq.mainEntity.some(q => q.name === 'What is Zykken?'));
   const contact = await renderRoute('/contact', site);
   assert.ok(contact.html.includes('"ContactPage"'), 'contact page typed ContactPage');
