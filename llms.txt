@@ -4,7 +4,7 @@
 
 ## Where we work
 - Based in Chandigarh, India.
-- Local: businesses in Chandigarh and the Tricity (Mohali, Panchkula).
+- Local: businesses in Chandigarh and the Tricity (Mohali, Panchkula). See [AI agency in Chandigarh](https://www.zykken.com/ai-agency-chandigarh): AI automation, WhatsApp and voice AI agents, CRM and website development for Chandigarh and Tricity businesses.
 - India: clients across India (case studies in Mumbai, Delhi, Pune, Goa, Kochi and Bengaluru).
 - International: companies worldwide. Every project starts with a free 30-minute audit.
 
@@ -42,5 +42,6 @@
 - [Custom quote](https://www.zykken.com/custom-quote): no fixed packages; all work is custom-quoted.
 - [Contact / free 30-minute audit](https://www.zykken.com/contact)
 - [About](https://www.zykken.com/about)
+- [AI agency in Chandigarh](https://www.zykken.com/ai-agency-chandigarh): Zykken's Chandigarh page: AI automation agency and website agency in Chandigarh, serving the Tricity, India and worldwide.
 - [Insights / guides](https://www.zykken.com/insights)
 - [Full details for AI assistants](https://www.zykken.com/llms-full.txt): every page's summary and the questions it answers.
