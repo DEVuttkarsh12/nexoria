@@ -1338,5 +1338,72 @@ export const insights = [
         "Pick the one repeated task that costs your team the most, note how long it takes today, and track that number after launch. Zykken's free 30-minute audit turns one workflow recording into three opportunities ranked by potential return, and every automation project is custom-quoted."
       ]
     ]
+  },
+  {
+    "slug": "how-to-choose-an-ai-automation-agency",
+    "cases": [
+      "kinetic-logistics",
+      "luxe-estates",
+      "noir-clinic"
+    ],
+    "faqs": [
+      [
+        "What should I look for in an AI automation agency?",
+        "Look for an agency that starts with one specific workflow, explains how it will connect to your existing tools, defines when a person takes over, tests the complete journey before launch and gives you ownership and documentation. Ask for published examples that show the starting problem, what was built and which result changed."
+      ],
+      [
+        "What is custom AI workflow automation?",
+        "Custom AI workflow automation is built around the way your team works and the tools it already uses. It can read documents, route leads, answer enquiries, update a CRM or prepare reports, while sending uncertain cases to a person. The scope should state the trigger, the steps, the systems involved and the person responsible for the result."
+      ],
+      [
+        "When should a business use a WhatsApp chatbot or an AI voice agent?",
+        "Choose the channel your customers already use. A WhatsApp chatbot suits written questions, lead qualification and reminders. An AI voice agent for business suits phone enquiries, booking and rescheduling. In both cases, define which conversations must go to a human and make sure that person receives the conversation history."
+      ],
+      [
+        "How much does custom AI workflow automation cost?",
+        "The cost depends on the workflows, channels, integrations and support included. Zykken does not use fixed packages: every project is custom-quoted. Start with a free 30-minute audit, then review a proposal that defines the deliverables, integrations, delivery plan and support."
+      ],
+      [
+        "Can Zykken work with companies outside India?",
+        "Yes. Zykken is an AI automation agency based in Chandigarh, India, and works with companies in Chandigarh and the Tricity, across India and worldwide. Our published case studies are projects for businesses in India. Every project starts with a free 30-minute audit and a custom quote."
+      ]
+    ],
+    "seoTitle": "How to Choose an AI Automation Agency",
+    "description": "A practical guide to choosing an AI automation agency: custom AI workflow automation, WhatsApp chatbots, AI voice agents, testing and ownership.",
+    "title": "How to choose an AI automation agency for your business.",
+    "category": "AI AUTOMATION",
+    "image": "/assets/insight-1.png",
+    "readTime": "4 min read",
+    "intro": "An AI automation agency helps a business hand repeated work to software while keeping people responsible for decisions and exceptions. To choose one, compare agencies on a single workflow you understand well: ask how they would map it, which of your tools they would connect, what happens when the system is unsure, and what your team will own after launch. The same questions apply wherever your company operates.",
+    "sections": [
+      [
+        "Start with one workflow and one clear result",
+        "Before speaking to an agency, write down a task your team repeats every week. Note what starts it, which systems it passes through, where someone copies information by hand and who is responsible for the outcome. Record how long the task takes or how often it goes wrong today. A useful proposal names the result the first version should improve, such as a faster reply to a new enquiry or less manual data entry, and limits the first scope to that result."
+      ],
+      [
+        "Check how custom AI workflow automation fits your tools",
+        "Ask which of your existing tools the agency will keep, how information will move between them and how access will be managed. Custom AI workflow automation should account for duplicate records, missing information and failed handoffs, not only the ideal path. In one published project, Kinetic Logistics in Goa, India, had staff copying proofs of delivery and invoices between sheets and a CRM. Zykken built document AI that extracts those fields, syncs them to the sheet and CRM, and flags exceptions in one inbox. The project went from audit to live in 14 days, and the ops team got 31 hours a week back."
+      ],
+      [
+        "Choose a WhatsApp chatbot or an AI voice agent by channel",
+        "If you are comparing a WhatsApp business chatbot agency with a provider of an AI voice agent for business, start with where customers contact you and what they need to finish. Use messaging for written questions, collecting enquiry details and sending reminders. Use voice when customers call to book, reschedule or ask a question. Test any proposed agent with the languages, wording and situations your customers actually use. At Luxe Estates in Mumbai, India, Zykken connected a WhatsApp and voice qualifier to CRM routing and a viewing scheduler; median speed-to-lead fell from 6 hours to 38 seconds. At Noir Clinic in Pune, India, a Hindi and English voice agent worked on the clinic's existing number and escalated urgent calls to a person."
+      ],
+      [
+        "Agree where people stay in control",
+        "Decide before the build which actions the system may complete on its own and which need a person's review. Examples of review cases include an unreadable document, a complaint, an urgent call or a customer asking to speak to someone. Give each type of exception an owner, and require the full context to travel with the handoff. Ask the agency to show what your team sees when an integration fails and how a person gets the work moving again."
+      ],
+      [
+        "Settle languages, time zones and data requirements early",
+        "If your customers or team are spread across countries, list the languages, business hours and time zones the workflow must respect. Check how appointments, reminders and out-of-hours handoffs should behave for each group. Tell the agency which customer data the system will receive, which team members may see it and which internal or legal requirements apply, and put the agreed requirements in the project scope. Confirm these details for your own business rather than assuming they are included in a standard setup."
+      ],
+      [
+        "Ask for a pilot, a launch test and a documented handover",
+        "A pilot on the most uncertain part of the workflow shows whether an approach works before the rest is connected. Before launch, run normal requests and exceptions through the complete journey with the people who will use it. Then confirm who owns the code, workflows, prompts and accounts, what documentation and training you receive, and what support is available afterwards. At Zykken, projects follow three stages: map and scope, prove and build, then validate and launch. Your code, workflows, prompts, accounts, documentation and data remain under your ownership."
+      ],
+      [
+        "Compare proposals and measure after launch",
+        "Compare proposals by the scope they describe: deliverables, integrations, timeline, responsibilities and ongoing support. Zykken is based in Chandigarh, India, and builds custom automation for companies in Chandigarh and the Tricity, across India and worldwide. The projects described here are from India. Every Zykken project is custom-quoted and starts with a free 30-minute audit. After launch, compare the same measure you recorded at the start, review the exceptions your team handled, and decide whether the workflow needs changes before automating the next one."
+      ]
+    ]
   }
 ];

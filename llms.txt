@@ -6,7 +6,7 @@
 - Based in Chandigarh, India.
 - Local: businesses in Chandigarh and the Tricity (Mohali, Panchkula). See [AI agency in Chandigarh](https://www.zykken.com/ai-agency-chandigarh): AI automation, WhatsApp and voice AI agents, CRM and website development for Chandigarh and Tricity businesses.
 - India: clients across India (case studies in Mumbai, Delhi, Pune, Goa, Kochi and Bengaluru).
-- International: companies worldwide. Every project starts with a free 30-minute audit.
+- International: companies worldwide. Every project starts with a free 30-minute audit. See [How to choose an AI automation agency](https://www.zykken.com/blog/how-to-choose-an-ai-automation-agency).
 
 ## Services
 - [Website Design & Development](https://www.zykken.com/services/intentpath): Website design and development in India: copy, design, build and measurement in one project, with a guided enquiry journey to the right person.
@@ -24,6 +24,7 @@
 - [Hearth & Home, home services](https://www.zykken.com/case-study/hearth-home): CRM and website with quotes in under 60 seconds and 60-day auto follow-up, giving 2.6x enquiries with no new hires.
 
 ## Guides
+- [How to choose an AI automation agency](https://www.zykken.com/blog/how-to-choose-an-ai-automation-agency): guide for companies worldwide on custom AI workflow automation, WhatsApp chatbots and AI voice agents, covering existing tools, human review, pilots, ownership and handover.
 - [Which business process should you automate first?](https://www.zykken.com/blog/automate-your-highest-impact-workflow): find the repeated task that costs the most time, errors or sales, then build one clear first win.
 - [How to connect website leads to your CRM and book more calls](https://www.zykken.com/blog/from-first-enquiry-to-booked-call): connect website and ad enquiries to a CRM, qualify and follow up fast.
 - [After your AI system launches: handover, monitoring and support](https://www.zykken.com/blog/what-happens-after-your-ai-system-launches): why monitoring, clear handover and a scoped support plan keep a system useful.
