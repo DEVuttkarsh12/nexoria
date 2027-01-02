@@ -1,3 +1,4 @@
+import {locationSection} from './location-links.mjs';
 import {serviceSpecimen} from './systems-visuals.mjs';
 import {services, caseStudies} from './content.mjs';
 import {escapeHtml as e, icon, tag, button} from './layout.mjs';
@@ -308,6 +309,8 @@ ${auto ? `\n    ${auto.html}\n` : ''}${wa ? `\n    ${wa.html}\n` : ''}${hindi ? 
     <section class="section detail-section detail-safeguards"><div class="container"><div class="detail-safety-grid"><div class="detail-copy reveal">${tag('Useful guardrails')}<h2>A system your team can understand.</h2><p>${e(copy.proof)}</p><a class="detail-text-link" href="/process">Explore testing, launch and handover ${icon('arrow')}</a></div><div class="detail-boundary-list">${copy.boundaries.map(([title, description]) => `<article class="reveal"><span aria-hidden="true">${icon('shield')}</span><div><h3>${e(title)}</h3><p>${e(description)}</p></div></article>`).join('')}</div></div></div></section>
 
     <section class="section detail-section"><div class="container detail-faq-grid"><div class="detail-section-heading heading-left reveal">${tag('Before we build')}<h2>A few useful answers.</h2><p>Bring your real workflow to the first conversation. We’ll help define what belongs in the scope.</p></div>${faq(faqs)}</div></section>
+
+    ${locationSection(`services/${slug}`)}
 
     <section class="section detail-section detail-related-section" aria-labelledby="related-title"><div class="container"><div class="detail-section-heading reveal">${tag('Related work and reading')}<h2 id="related-title">See ${e(item.title)} in practice.</h2><p>Client projects that used this kind of build, and practical notes on planning it.</p></div>${serviceRelatedLinks(slug)}</div></section>
 

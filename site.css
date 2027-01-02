@@ -1588,3 +1588,7 @@ p{color:#52525b}
 .home-service-india-link{font-size:13px;color:#d4d4dc}
 .home-service-india-link:hover{color:#fff}
 .home-insights .section-end{display:flex;justify-content:center}
+
+.article-location ul{list-style:none;padding:0;margin:20px 0 0}
+.article-location li{margin:0;padding:0}
+.article-location .detail-text-link{display:inline-flex;align-items:flex-start;max-width:100%;padding:10px 0;color:#18181b}
